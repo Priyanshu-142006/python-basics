@@ -18,3 +18,7 @@ print(type(age))
 print(type(is_student))
 print(type(marks_obtained))
 
+#Basic input and output from the user
+print("----Basic input and output from the user----")
+text=input("Enter a name:")
+print("Hello",text)
