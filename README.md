@@ -5,3 +5,7 @@ This repository is for practicing python fundamentals step by step.
 - Basic input and output from the user
 - Simple python scripts 
 - Keywords
+- Comments in python
+- Types of operators
+- Type conversion
+
