@@ -4,3 +4,4 @@ This repository is for practicing python fundamentals step by step.
 - Variables and data types
 - Basic input and output from the user
 - Simple python scripts 
+- Keywords
